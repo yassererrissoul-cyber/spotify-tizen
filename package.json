@@ -1,0 +1,9 @@
+{
+  "name": "spotify-tizen",
+  "version": "1.0.0",
+  "packageType": "mods",
+  "appName": "Spotify Mod",
+  "websiteURL": "https://open.spotify.com",
+  "main": "inject.js",
+  "keys": []
+}   
